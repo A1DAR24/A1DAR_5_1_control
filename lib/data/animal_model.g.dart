@@ -1,0 +1,13 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'animal_model.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+AnimalModel _$AnimalModelFromJson(Map<String, dynamic> json) =>
+    AnimalModel(image: json['message'] as String);
+
+Map<String, dynamic> _$AnimalModelToJson(AnimalModel instance) =>
+    <String, dynamic>{'message': instance.image};
